@@ -1,0 +1,15 @@
+# Never commit API keys
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Mac
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
